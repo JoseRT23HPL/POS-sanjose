@@ -1,0 +1,35 @@
+/* ===== 00-variables.css ===== */
+:root {
+    /* COLORES PRINCIPALES - los que te gustan */
+    --primary-dark: #1a2980;        /* Azul oscuro del sidebar */
+    --primary-light: #3498db;        /* Azul claro */
+    
+    /* COLORES DE TEXTO */
+    --text-white: #ffffff;            /* Texto blanco (header, sidebar) */
+    --text-dark: #2c3e50;             /* Texto negro (tablas) */
+    --text-primary: #1a2980;           /* Texto azul (títulos) */
+    --text-gray: #7f8c8d;              /* Texto gris */
+    
+    /* COLORES DE FONDO */
+    --bg-sidebar: linear-gradient(180deg, #1a2980, #2c3e50);
+    --bg-header: linear-gradient(135deg, #1a2980, #3498db);
+    
+    /* COLORES DE ESTADO */
+    --success: #27ae60;                /* Verde éxito (botones) */
+    --success-light: #2ecc71;
+    --danger: #e74c3c;
+    --warning: #f39c12;
+    
+    /* COLORES NEUTRALES */
+    --gray-border: #e0e0e0;
+    --gray-bg: #f8f9fa;
+    
+    /* BORDES */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-full: 50px;
+    
+    /* SOMBRAS */
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+}

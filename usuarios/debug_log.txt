@@ -1,0 +1,432 @@
+2026-02-18 01:00:10 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 2
+    [user_nombre] => Administrador
+    [user_usuario] => admin
+    [user_rol] => super_admin
+    [login_time] => 1771395172
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+)
+
+
+2026-02-18 01:01:03 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 2
+    [user_nombre] => Administrador
+    [user_usuario] => admin
+    [user_rol] => super_admin
+    [login_time] => 1771395172
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+)
+
+
+2026-02-18 01:03:45 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+    [modo_edicion] => 0
+    [nombre] => Zahira Jazmin
+    [usuario] => ZAZA
+    [email] => rzahira553@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 0
+    [telefono] => 2491315444
+)
+
+SESSION: Array
+(
+    [user_id] => 2
+    [user_nombre] => Administrador
+    [user_usuario] => admin
+    [user_rol] => super_admin
+    [login_time] => 1771395172
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+)
+
+
+2026-02-18 01:03:45 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+    [modo_edicion] => 0
+    [nombre] => Zahira Jazmin
+    [usuario] => ZAZA
+    [email] => rzahira553@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 0
+    [telefono] => 2491315444
+)
+
+SESSION: Array
+(
+    [user_id] => 2
+    [user_nombre] => Administrador
+    [user_usuario] => admin
+    [user_rol] => super_admin
+    [login_time] => 1771395172
+    [csrf_token] => b3ea9097f6cfb0074f2ba3f8536cb20927ab0847c16a3e200ed409b10045bce1
+)
+
+
+2026-02-18 15:37:21 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 27664c9935e4569d46bb7f591f87b1f617e4a8f0ef47aaec30c55d88946fc768
+    [modo_edicion] => 0
+    [nombre] => Zahira Jazmin
+    [usuario] => ZAZA
+    [email] => rzahira553@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => 2491315444
+)
+
+SESSION: Array
+(
+    [user_id] => 2
+    [user_nombre] => Administrador
+    [user_usuario] => admin
+    [user_rol] => super_admin
+    [login_time] => 1771450595
+    [csrf_token] => 27664c9935e4569d46bb7f591f87b1f617e4a8f0ef47aaec30c55d88946fc768
+)
+
+
+2026-02-18 15:37:22 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 27664c9935e4569d46bb7f591f87b1f617e4a8f0ef47aaec30c55d88946fc768
+    [modo_edicion] => 0
+    [nombre] => Zahira Jazmin
+    [usuario] => ZAZA
+    [email] => rzahira553@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => 2491315444
+)
+
+SESSION: Array
+(
+    [user_id] => 2
+    [user_nombre] => Administrador
+    [user_usuario] => admin
+    [user_rol] => super_admin
+    [login_time] => 1771450595
+    [csrf_token] => 27664c9935e4569d46bb7f591f87b1f617e4a8f0ef47aaec30c55d88946fc768
+)
+
+
+2026-02-18 16:23:27 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453168
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+)
+
+
+2026-02-18 16:23:27 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453168
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+)
+
+
+2026-02-18 16:25:11 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453168
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+)
+
+
+2026-02-18 16:25:12 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453168
+    [csrf_token] => 8fd7e95d13741e2ed72587a587b287771f3040c25f1e99c22dc60a06aff0803c
+)
+
+
+2026-02-18 16:29:21 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453732
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+)
+
+
+2026-02-18 16:29:21 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+    [modo_edicion] => 0
+    [nombre] => joserthpl
+    [usuario] => checo
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => cajero
+    [estado] => 1
+    [telefono] => (55) 1234-5678
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453732
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+)
+
+
+2026-02-18 16:30:12 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+    [modo_edicion] => 0
+    [nombre] => Margarita 
+    [usuario] => mago
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => admin
+    [estado] => 1
+    [telefono] => 
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453732
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+)
+
+
+2026-02-18 16:30:12 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+    [modo_edicion] => 0
+    [nombre] => Margarita 
+    [usuario] => mago
+    [email] => josemiguelrodrigueztinoco0@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => admin
+    [estado] => 1
+    [telefono] => 
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453732
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+)
+
+
+2026-02-18 16:30:32 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+    [modo_edicion] => 0
+    [nombre] => Margarita 
+    [usuario] => mago
+    [email] => mago@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => admin
+    [estado] => 1
+    [telefono] => 
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453732
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+)
+
+
+2026-02-18 16:30:32 - INICIO
+POST: Array
+(
+    [id] => 0
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+    [modo_edicion] => 0
+    [nombre] => Margarita 
+    [usuario] => mago
+    [email] => mago@gmail.com
+    [password] => Julio230703?
+    [confirmar_password] => Julio230703?
+    [rol] => admin
+    [estado] => 1
+    [telefono] => 
+)
+
+SESSION: Array
+(
+    [user_id] => 1
+    [user_nombre] => Zahira Jazmin
+    [user_usuario] => ZAZA
+    [user_rol] => super_admin
+    [login_time] => 1771453732
+    [csrf_token] => 9b68b76047be2b6a7f2854b7fb450a9f9acff8818daf9630ba17b99d8347ecb4
+)
+
+

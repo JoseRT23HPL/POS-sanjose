@@ -1,0 +1,68 @@
+2026-02-19 01:15:37
+FILES: Array
+(
+    [excel_file] => Array
+        (
+            [name] => Prueba_catalago.xlsx
+            [full_path] => Prueba_catalago.xlsx
+            [type] => application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+            [tmp_name] => C:\xampp\tmp\php4FA6.tmp
+            [error] => 0
+            [size] => 11586
+        )
+
+)
+
+POST: Array
+(
+    [primera_fila] => true
+)
+
+
+2026-02-19 01:19:04
+FILES: Array
+(
+    [excel_file] => Array
+        (
+            [name] => Prueba_catalago.xlsx
+            [full_path] => Prueba_catalago.xlsx
+            [type] => application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+            [tmp_name] => C:\xampp\tmp\php7706.tmp
+            [error] => 0
+            [size] => 11586
+        )
+
+)
+
+POST: Array
+(
+    [primera_fila] => true
+)
+
+
+=== INICIO ===
+Archivo: Prueba_catalago.xlsx
+Tamaño: 11586 bytes
+Temporal: C:\xampp\tmp\php418C.tmp
+Cargando archivo con PhpSpreadsheet...
+=== INICIO ===
+Archivo: Prueba_catalago.xlsx
+Tamaño: 11586 bytes
+Temporal: C:\xampp\tmp\php10DF.tmp
+Cargando archivo con PhpSpreadsheet...
+=== INICIO ===
+Archivo: Prueba_catalago.xlsx
+Tamaño: 11586 bytes
+Temporal: C:\xampp\tmp\php4510.tmp
+Cargando archivo con PhpSpreadsheet...
+=== INICIO ===
+Archivo: Prueba_catalago.xlsx
+Tamaño: 11586 bytes
+Cargando archivo con PhpSpreadsheet...
+=== INICIO ===
+Archivo: Prueba_catalago.xlsx
+Tamaño: 11586 bytes
+Cargando archivo con PhpSpreadsheet...
+Archivo cargado correctamente
+Total filas: 12
+Importados: 11

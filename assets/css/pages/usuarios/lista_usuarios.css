@@ -1,0 +1,1046 @@
+/* =============================================
+   LISTA DE USUARIOS - Estilos específicos
+   ============================================= */
+   /* ===== 1. TOOLBAR Y STATS CARDS ===== */
+/* ===== SOLUCIÓN: SIDEBAR NO TAPA EL CONTENIDO ===== */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden; /* Evita scroll doble */
+}
+
+body {
+    display: flex;
+    background: #f5f7fa;
+}
+
+/* ===== SIDEBAR FIJO ===== */
+.sidebar {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 70px !important;
+    height: 100vh !important;
+    background: linear-gradient(180deg, #1a2980 0%, #2c3e50 100%) !important;
+    color: white !important;
+    z-index: 1000 !important;
+    transition: width 0.3s ease !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+.sidebar:hover,
+.sidebar.expanded {
+    width: 250px !important;
+}
+
+/* ===== CONTENIDO PRINCIPAL - RESPETA EL SIDEBAR ===== */
+.main-content {
+    margin-left: 70px !important;  /* Mismo ancho que sidebar */
+    width: calc(100% - 70px) !important;
+    height: 100vh !important;
+    overflow-y: auto !important;    /* Scroll aquí */
+    display: flex !important;
+    flex-direction: column !important;
+    transition: margin-left 0.3s ease, width 0.3s ease !important;
+}
+
+/* Cuando el sidebar está expandido */
+.sidebar:hover ~ .main-content,
+.sidebar.expanded ~ .main-content,
+.main-content.sidebar-expanded {
+    margin-left: 250px !important;
+    width: calc(100% - 250px) !important;
+}
+
+/* ===== HEADER DENTRO DEL CONTENIDO ===== */
+.main-header {
+    flex-shrink: 0 !important;  /* No se encoge */
+    background: linear-gradient(135deg, #1a2980, #3498db) !important;
+    color: white !important;
+    padding: 0 30px !important;
+    min-height: 90px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+
+/* ===== WRAPPER DEL CONTENIDO ===== */
+.content-wrapper {
+    flex: 1 !important;
+    padding: 30px !important;
+    overflow-y: auto !important;
+    background: #f5f7fa !important;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .sidebar {
+        transform: translateX(-100%) !important;
+        width: 250px !important;
+    }
+    
+    .sidebar.mobile-open {
+        transform: translateX(0) !important;
+    }
+    
+    .main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+    
+    .main-header {
+        padding: 15px 20px !important;
+    }
+    
+    .content-wrapper {
+        padding: 20px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 15px !important;
+        padding: 20px !important;
+        min-height: auto !important;
+    }
+    
+    .content-wrapper {
+        padding: 15px !important;
+    }
+}
+.toolbar-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stats-cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 200px;
+    border: 1px solid var(--gray-border);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-light);
+}
+
+.stat-content h3 {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    margin-bottom: 8px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.stat-card:nth-child(1) .stat-icon {
+    background: linear-gradient(135deg, rgba(52, 152, 219, 0.1) 0%, rgba(52, 152, 219, 0.2) 100%);
+    color: var(--primary-light);
+}
+
+.stat-card:nth-child(2) .stat-icon {
+    background: linear-gradient(135deg, rgba(46, 204, 113, 0.1) 0%, rgba(46, 204, 113, 0.2) 100%);
+    color: var(--success);
+}
+
+.stat-card:nth-child(3) .stat-icon {
+    background: linear-gradient(135deg, rgba(155, 89, 182, 0.1) 0%, rgba(155, 89, 182, 0.2) 100%);
+    color: #9b59b6;
+}
+
+/* ===== 2. BOTONES DE ACCIÓN ===== */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-add-user {
+    background: linear-gradient(to right, var(--success-light), var(--success));
+    color: white;
+    padding: 12px 25px;
+    border-radius: var(--radius-full);
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-add-user:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(to right, var(--success), var(--success-light));
+}
+
+.btn-export {
+    background: white;
+    color: var(--text-dark);
+    padding: 12px 25px;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--gray-border);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-export:hover {
+    background: var(--gray-border);
+    border-color: var(--text-gray);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ===== 3. FILTROS Y BÚSQUEDA ===== */
+.filters-section {
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--gray-border);
+}
+
+.search-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-input {
+    position: relative;
+    flex: 1;
+    min-width: 250px;
+}
+
+.search-input input {
+    width: 100%;
+    height: 48px;
+    padding: 12px 45px;
+    border: 2px solid var(--gray-border);
+    border-radius: var(--radius-full);
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.search-input input:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    outline: none;
+}
+
+.search-input i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-gray);
+}
+
+.clear-btn {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: var(--text-gray);
+    cursor: pointer;
+}
+
+.clear-btn:hover {
+    color: var(--danger);
+}
+
+.btn-search {
+    background: var(--primary-dark);
+    color: white;
+    padding: 12px 25px;
+    border-radius: var(--radius-full);
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.btn-search:hover {
+    background: var(--primary-light);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.filter-options {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 180px;
+}
+
+.filter-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.filter-group select {
+    border-radius: var(--radius-full);
+    border: 2px solid var(--gray-border);
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    background: white;
+    cursor: pointer;
+}
+
+.filter-group select:focus {
+    border-color: var(--primary-light);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+/* ===== 4. TABLA DE USUARIOS ===== */
+.table-container {
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 25px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--gray-border);
+    margin-bottom: 25px;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--gray-border);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.table-header h3 {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.table-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.user-count {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    font-weight: 500;
+}
+
+.pagination-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pagination-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid var(--gray-border);
+    background: white;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.pagination-btn:hover:not(:disabled) {
+    border-color: var(--primary-light);
+    background: rgba(52, 152, 219, 0.1);
+    transform: translateY(-2px);
+    color: var(--primary-light);
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.page-number {
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+/* Tabla */
+.table-responsive {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.users-table th {
+    background: rgba(52, 152, 219, 0.1);
+    color: var(--text-primary);
+    font-weight: 600;
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 2px solid var(--gray-border);
+    white-space: nowrap;
+}
+
+.users-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid var(--gray-border);
+    vertical-align: middle;
+    color: var(--text-dark);
+}
+
+.users-table tbody tr:hover td {
+    background: rgba(52, 152, 219, 0.05);
+}
+
+.users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Checkbox */
+.users-table input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--primary-light);
+}
+
+/* Avatar en tabla */
+.user-avatar-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.table-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.admin-avatar {
+    background: linear-gradient(135deg, rgba(155, 89, 182, 0.1) 0%, rgba(155, 89, 182, 0.2) 100%);
+    color: #9b59b6;
+}
+
+.cashier-avatar {
+    background: linear-gradient(135deg, rgba(52, 152, 219, 0.1) 0%, rgba(52, 152, 219, 0.2) 100%);
+    color: var(--primary-light);
+}
+
+.user-details-cell {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-details-cell strong {
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.user-details-cell small {
+    color: var(--text-gray);
+    font-size: 0.8rem;
+    margin-top: 2px;
+}
+
+/* Badges de rol */
+.badge-cashier {
+    background: rgba(52, 152, 219, 0.1);
+    color: var(--primary-light);
+    border: 1px solid rgba(52, 152, 219, 0.3);
+    padding: 5px 12px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-size: 0.8rem;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+.badge-admin {
+    background: rgba(155, 89, 182, 0.1);
+    color: #9b59b6;
+    border: 1px solid rgba(155, 89, 182, 0.3);
+    padding: 5px 12px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-size: 0.8rem;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+/* Estado del usuario */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.status-active {
+    background: rgba(46, 204, 113, 0.1);
+    color: var(--success);
+    border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+.status-active i {
+    font-size: 0.6rem;
+    color: var(--success);
+}
+
+.status-inactive {
+    background: rgba(231, 76, 60, 0.1);
+    color: var(--danger);
+    border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+.status-inactive i {
+    font-size: 0.6rem;
+    color: var(--danger);
+}
+
+/* Celda de fecha */
+.date-cell {
+    display: flex;
+    flex-direction: column;
+}
+
+.date {
+    font-weight: 600;
+    color: var(--text-dark);
+    font-size: 0.9rem;
+}
+
+.time {
+    color: var(--text-gray);
+    font-size: 0.8rem;
+    margin-top: 2px;
+}
+
+/* Acciones */
+.actions-cell {
+    width: 120px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.btn-action {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.btn-edit {
+    background: rgba(52, 152, 219, 0.1);
+    color: var(--primary-light);
+}
+
+.btn-edit:hover {
+    background: var(--primary-light);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-view {
+    background: rgba(46, 204, 113, 0.1);
+    color: var(--success);
+}
+
+.btn-view:hover {
+    background: var(--success);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-delete {
+    background: rgba(231, 76, 60, 0.1);
+    color: var(--danger);
+}
+
+.btn-delete:hover {
+    background: var(--danger);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+/* ===== 5. ACCIONES MASIVAS ===== */
+.bulk-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: rgba(52, 152, 219, 0.05);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--gray-border);
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.bulk-selection {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.bulk-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-bulk {
+    padding: 8px 15px;
+    border-radius: var(--radius-full);
+    border: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-bulk:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-bulk-activate {
+    background: rgba(46, 204, 113, 0.1);
+    color: var(--success);
+    border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+.btn-bulk-activate:not(:disabled):hover {
+    background: var(--success);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-bulk-deactivate {
+    background: rgba(243, 156, 18, 0.1);
+    color: var(--warning);
+    border: 1px solid rgba(243, 156, 18, 0.3);
+}
+
+.btn-bulk-deactivate:not(:disabled):hover {
+    background: var(--warning);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-bulk-delete {
+    background: rgba(231, 76, 60, 0.1);
+    color: var(--danger);
+    border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+.btn-bulk-delete:not(:disabled):hover {
+    background: var(--danger);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ===== 6. INFORMACIÓN ADICIONAL ===== */
+.additional-info {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.info-card {
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--gray-border);
+}
+
+.info-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--gray-border);
+}
+
+.info-header h4 {
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-content {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+.info-content p {
+    margin-bottom: 8px;
+}
+
+.info-content p:last-child {
+    margin-bottom: 0;
+}
+
+.info-content strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.quick-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quick-stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-radius: var(--radius-sm);
+    background: rgba(52, 152, 219, 0.05);
+    border: 1px solid rgba(52, 152, 219, 0.1);
+    transition: all 0.3s ease;
+}
+
+.quick-stat:hover {
+    transform: translateX(5px);
+    background: rgba(52, 152, 219, 0.1);
+}
+
+.quick-stat-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(52, 152, 219, 0.1) 0%, rgba(52, 152, 219, 0.2) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: var(--primary-light);
+    flex-shrink: 0;
+}
+
+.quick-stat-content h4 {
+    color: var(--text-dark);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.quick-stat-value {
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* ===== 7. RESPONSIVE ===== */
+@media (max-width: 1200px) {
+    .additional-info {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    .toolbar-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .stats-cards {
+        justify-content: center;
+    }
+    
+    .action-buttons {
+        justify-content: center;
+    }
+    
+    .filter-options {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .stats-cards {
+        flex-direction: column;
+    }
+    
+    .stat-card {
+        min-width: auto;
+    }
+    
+    .search-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .search-input {
+        width: 100%;
+    }
+    
+    .btn-search {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .filter-options {
+        flex-direction: column;
+    }
+    
+    .filter-group {
+        min-width: auto;
+    }
+    
+    .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .table-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .bulk-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .bulk-buttons {
+        flex-direction: column;
+    }
+    
+    .btn-bulk {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .user-avatar-cell {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 576px) {
+    .filter-group {
+        width: 100%;
+    }
+    
+    .users-table {
+        font-size: 0.85rem;
+    }
+    
+    .users-table th,
+    .users-table td {
+        padding: 10px 8px;
+    }
+    
+    .status-badge {
+        font-size: 0.75rem;
+        padding: 4px 8px;
+    }
+    
+    .badge-cashier,
+    .badge-admin {
+        font-size: 0.7rem;
+        padding: 3px 8px;
+    }
+    
+    .action-buttons {
+        gap: 4px;
+    }
+    
+    .btn-action {
+        width: 30px;
+        height: 30px;
+        font-size: 0.8rem;
+    }
+}
+
+/* ===== 8. SCROLL PERSONALIZADO ===== */
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: var(--radius-full);
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: var(--primary-light);
+    border-radius: var(--radius-full);
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+}
+/* Selectores más específicos */
+.users-table thead tr th {
+    color: #1a2980 !important;
+}
+
+table.users-table tbody tr td .action-buttons .btn-deactivate {
+    background: rgba(243, 156, 18, 0.1) !important;
+    color: #f39c12 !important;
+}
+
+table.users-table tbody tr td .action-buttons .btn-deactivate:hover {
+    background: #f39c12 !important;
+    color: white !important;
+}
+/* ===== TÍTULO PRINCIPAL DE LA TABLA ===== */
+
+/* Opción 1: Si es un H3 dentro del card-header */
+.card-header h3 {
+    color: var(--primary-dark) !important;  /* Azul oscuro #1a2980 */
+}
+
+/* Opción 2: Si es un H3 directamente */
+h3 {
+    color: var(--primary-dark) !important;
+}
+
+/* Opción 3: Selector más específico para tu caso */
+.table-header h3,
+.card-header h3,
+h3:contains("Lista de Usuarios del Sistema"),
+h3:contains("lista de Usuarios del Sistema") {
+    color: #1a2980 !important;
+}
+
+/* Opción 4: POR CLASE ESPECÍFICA (LA MÁS SEGURA) */
+.table-header h3,
+.card-container .card-header h3,
+.card-header h3 {
+    color: #1a2980 !important;
+    font-weight: 600;
+}
+
+/* Opción 5: Si quieres forzar con el texto exacto */
+h3 {
+    color: #1a2980 !important;
+}
+
+/* Respaldo: cualquier título dentro del contenedor de la tabla */
+.table-container h3,
+.table-container .card-header h3,
+.table-container .table-header h3 {
+    color: #1a2980 !important;
+}

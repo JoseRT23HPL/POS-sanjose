@@ -1,0 +1,201 @@
+/* sidebar.css - VERSIÓN CORREGIDA */
+
+/* Base del sidebar */
+.sidebar {
+    width: 70px;
+    background: linear-gradient(180deg, #1a2980 0%, #2c3e50 100%);
+    color: white;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Sidebar expandido por hover o clic */
+.sidebar:hover,
+.sidebar.expanded {
+    width: 250px;
+}
+
+/* Botón hamburguesa */
+.menu-toggle {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+    z-index: 1001;
+}
+
+.sidebar:hover .menu-toggle,
+.sidebar.expanded .menu-toggle {
+    transform: rotate(180deg);
+}
+
+/* Logo */
+.logo-container {
+    padding: 25px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.logo-icon {
+    font-size: 2.2rem;
+    color: #26d0ce;
+    margin-bottom: 10px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    margin: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.sidebar:hover .logo-text,
+.sidebar.expanded .logo-text {
+    opacity: 1;
+}
+
+.logo-accent {
+    color: #26d0ce;
+    margin-left: 5px;
+}
+
+.logo-subtext {
+    font-size: 0.75rem;
+    color: #26d0ce;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.sidebar:hover .logo-subtext,
+.sidebar.expanded .logo-subtext {
+    opacity: 1;
+}
+
+/* Menú de navegación */
+.nav-menu {
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.nav-item {
+    display: block;
+    white-space: nowrap;
+}
+
+.nav-item a {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+/* Iconos - SIEMPRE visibles y centrados */
+.nav-item i {
+    font-size: 1.2rem;
+    min-width: 70px; /* Mismo ancho que sidebar colapsado */
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Texto del menú - oculto por defecto */
+.nav-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+}
+
+/* Mostrar texto cuando sidebar está expandido */
+.sidebar:hover .nav-text,
+.sidebar.expanded .nav-text {
+    opacity: 1;
+}
+
+/* Ajustar padding cuando está expandido */
+.sidebar:hover .nav-item a,
+.sidebar.expanded .nav-item a {
+    padding: 15px 20px;
+}
+
+/* Hover en items */
+.nav-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item.active {
+    background: rgba(38, 208, 206, 0.2);
+    border-left: 4px solid #26d0ce;
+}
+
+/* Logout item */
+.nav-item.logout-item {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-item.logout-item i {
+    color: #e74c3c;
+}
+
+/* Animación flotante */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .sidebar {
+        transform: translateX(-100%);
+        width: 250px;
+    }
+    
+    .sidebar.mobile-open {
+        transform: translateX(0);
+    }
+    
+    .sidebar .nav-text {
+        opacity: 1;
+    }
+    
+    .sidebar .nav-item a {
+        padding: 15px 20px;
+    }
+    
+    .sidebar .nav-item i {
+        min-width: 24px;
+        margin-right: 20px;
+    }
+}
